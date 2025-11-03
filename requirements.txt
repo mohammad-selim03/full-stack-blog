@@ -1,0 +1,32 @@
+# Django
+Django>=4.2,<5.0
+djangorestframework>=3.14.0
+
+# Database
+psycopg2-binary>=2.9.9
+
+# Image handling
+Pillow>=10.0.0
+
+# Rich text editor
+django-ckeditor>=6.7.0
+
+# Tagging
+django-taggit>=5.0.0
+
+# CORS headers
+django-cors-headers>=4.3.0
+
+# Environment variables
+python-decouple>=3.8
+
+# Development tools
+django-debug-toolbar>=4.2.0
+
+# Testing
+pytest>=7.4.0
+pytest-django>=4.7.0
+
+# Code quality
+flake8>=6.1.0
+black>=23.11.0

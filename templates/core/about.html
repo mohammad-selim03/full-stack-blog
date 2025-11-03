@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block title %}About - Blog{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <h1 class="mb-4">About Us</h1>
+            
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h2 class="h4">Our Mission</h2>
+                    <p>
+                        Welcome to our blog! We are dedicated to sharing knowledge, insights, 
+                        and experiences across various topics. Our mission is to create a 
+                        platform where ideas can flourish and readers can find valuable content.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h2 class="h4">What We Write About</h2>
+                    <p>
+                        Our blog covers a wide range of topics including technology, programming, 
+                        web development, design, and much more. We strive to provide high-quality, 
+                        informative content that helps our readers learn and grow.
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-body">
+                    <h2 class="h4">Get In Touch</h2>
+                    <p>
+                        We love hearing from our readers! If you have any questions, suggestions, 
+                        or just want to say hello, feel free to reach out through our 
+                        <a href="{% url 'core:contact' %}">contact page</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
